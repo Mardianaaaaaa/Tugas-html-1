@@ -1,0 +1,32 @@
+header{
+    background-color: aqua;
+}
+.image,h1,.content,p,ul{
+    display: flex;
+    justify-content: center;
+    color: black;
+}
+body{
+    background-image: url(img/pantai.jpg);
+}
+img{
+    border-radius: 50%;
+}
+a{
+    justify-content: center;
+  margin: 5px;  
+    display: flex;
+}
+h1,p,a{
+    justify-content: center;
+    display: flex;
+}
+
+h1,li,a{
+    justify-content: center;
+    display: flex;
+     }
+     body{
+        background-image: url(img/pantai.jpg);
+    
+     }
